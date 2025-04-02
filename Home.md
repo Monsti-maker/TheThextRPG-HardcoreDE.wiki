@@ -7,14 +7,14 @@ Willkommen zur offiziellen Wiki von TheThextRPG-HardcoreDE, einem textbasierten 
 
 
 
--[Einführung](https://github.com/Monsti-maker/TheThextRPG-HardcoreDE.wiki.git)
+-[Einführung](https://github.com/Monsti-maker/TheThextRPG-HardcoreDE/wiki/Einführung)
 
--Installation
+-[Installation](https://github.com/Monsti-maker/TheThextRPG-HardcoreDE/wiki/Installation)
 
--Spielanleitung
+-[Spielanleitung](https://github.com/Monsti-maker/TheThextRPG-HardcoreDE/wiki/Spielanleitung)
 
--Features
+-[Features](https://github.com/Monsti-maker/TheThextRPG-HardcoreDE/wiki/Features)
 
--Entwicklung
+-[Entwicklung](https://github.com/Monsti-maker/TheThextRPG-HardcoreDE/wiki/Entwicklung)
 
--Mitwirken
+-[Mitwirken](https://github.com/Monsti-maker/TheThextRPG-HardcoreDE/wiki/Mitwirken)
