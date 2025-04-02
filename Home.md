@@ -1,8 +1,8 @@
-# TheThextRPG-HardcoreDE Wiki# 
+# TheThextRPG-HardcoreDE Wiki
 
 Willkommen zur offiziellen Wiki von TheThextRPG-HardcoreDE, einem textbasierten Hardcore-Rollenspiel, das in C++ entwickelt wurde.
 
-## Inhaltsverzeichnis## 
+## Inhaltsverzeichnis 
 
 ***
 
