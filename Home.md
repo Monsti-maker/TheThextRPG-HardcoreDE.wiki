@@ -4,7 +4,7 @@ Willkommen zur offiziellen Wiki von TheThextRPG-HardcoreDE, einem textbasierten 
 
 -Inhaltsverzeichnis
 
--Einführung
+-[Einführung](https://github.com/Monsti-maker/TheThextRPG-HardcoreDE.wiki.git)
 
 -Installation
 
